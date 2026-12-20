@@ -1,35 +1,84 @@
-### Hi there 👋
-<h1 align="center">Hi, I'm Jake Finch</h1>
-<h3 align="center">A full-stack developer by day, curious techy by night</h3>
-
-- 🌱 For my free time I'm currently learning **Scaling AI Workflows, Agentic Design Patterns, Golang and wherever the road takes me**
-
-- 💬 Ask me about **AI Agents, LLM Orchestration, and Project Ideas**
-
-- 📫 How to reach me **JacobDavidFinch@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/jacobfinch" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="jacobfinch" height="30" width="40" /></a>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="Jake Finch — Agentic Full-Stack Developer" src="./assets/hero-light.svg" width="800" />
+  </picture>
 </p>
 
-<h3 align="left">My Tech Arsenal & AI Toolkit:</h3>
-<p>
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google_AI_Studio-4285F4?style=for-the-badge&logo=google&logoColor=white" />
-  <img src="https://img.shields.io/badge/NotebookLM-4285F4?style=for-the-badge&logo=google&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cursor-1A1A1A?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
-  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
+<p align="center">
+  <a href="https://www.jakefinch.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/chip-portfolio-light.svg" /><img alt="jakefinch.dev" src="./assets/chip-portfolio-light.svg" /></picture></a>&nbsp;
+  <a href="https://jfinchy.github.io/mouthpiece/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-mouthpiece-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/chip-mouthpiece-light.svg" /><img alt="Mouthpiece Live" src="./assets/chip-mouthpiece-light.svg" /></picture></a>&nbsp;
+  <a href="https://jfinchy.github.io/stack-explorer/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-stack-explorer-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/chip-stack-explorer-light.svg" /><img alt="Stack Explorer Live" src="./assets/chip-stack-explorer-light.svg" /></picture></a>&nbsp;
+  <a href="https://morning-podcast.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-morning-pod-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/chip-morning-pod-light.svg" /><img alt="Morning Pod Live" src="./assets/chip-morning-pod-light.svg" /></picture></a>&nbsp;
+  <a href="https://www.linkedin.com/in/JacobFinch"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/chip-linkedin-light.svg" /><img alt="LinkedIn" src="./assets/chip-linkedin-light.svg" /></picture></a>&nbsp;
+  <a href="mailto:JacobDavidFinch@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/chip-email-light.svg" /><img alt="Email" src="./assets/chip-email-light.svg" /></picture></a>
 </p>
+
+---
+
+### Selected Work
+
+<p align="center">
+  <a href="https://github.com/JFinchy/playground"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-playground-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-playground-light.svg" /><img alt="playground — 6-framework storefront benchmark" src="./assets/card-playground-light.svg" width="392" /></picture></a>&nbsp;
+  <a href="https://github.com/JFinchy/mouthpiece"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-mouthpiece-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-mouthpiece-light.svg" /><img alt="mouthpiece — on-device Apple Silicon dictation" src="./assets/card-mouthpiece-light.svg" width="392" /></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/JFinchy/gate"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-gate-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-gate-light.svg" /><img alt="gate — deterministic AI verification and guardrails" src="./assets/card-gate-light.svg" width="392" /></picture></a>&nbsp;
+  <a href="https://github.com/JFinchy/rewind"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-rewind-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-rewind-light.svg" /><img alt="rewind — Execution Intelligence Workbench" src="./assets/card-rewind-light.svg" width="392" /></picture></a>
+</p>
+
+#### More Products, Tooling & Labs
+
+| Project | Focus | What It Solves |
+| :--- | :--- | :--- |
+| **[stack-explorer](https://github.com/JFinchy/stack-explorer)** ([live &#8599;](https://jfinchy.github.io/stack-explorer/)) | `Frontend & Systems` | Offline interactive visualizer tracing a request through AWS, browser rendering, and CI/CD. |
+| **[shotlab](https://github.com/JFinchy/shotlab)** | `Product & 3D` | Desktop launch-monitor analytics, causal coaching, 11 OBS overlays, and a Three.js 3D Game Lab. |
+| **[morning-pod](https://github.com/JFinchy/morning-pod)** ([live &#8599;](https://morning-podcast.vercel.app)) | `Applied AI Product` | Next.js 15 + Bun AI podcast generator with 48-combo Playwright E2E and WCAG-AA UI *(TTS upgrade next)*. |
+| **[tag](https://github.com/JFinchy/tag)** | `Dev / Browser UX` | Smart browser tab grouping, auto-suspension, and memory tracking extension *(opening up soon)*. |
+| **`shadow-diff`** | `In the Lab` | Early exploration in behavioral diffing and verification workflows for fast-moving codebases. |
+
+---
+
+### How I Ship
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/workflow-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/workflow-light.svg" />
+    <img alt="How I ship: Find Bottleneck -> Build Clean UX -> Ship Dev Tools -> Wire Guardrails" src="./assets/workflow-light.svg" width="800" />
+  </picture>
+</p>
+
+- **Product outcomes over hype** — Start from the real user or team bottleneck, ship crisp frontend and full-stack software, and measure whether it actually saves time.
+- **Developer enablement as leverage** — Build local-first tools (`mouthpiece`, `rewind`, `tag`) that remove daily friction for engineers and coding agents alike.
+- **Applied AI with hard guardrails** — Pair modern LLM workflows with deterministic checks (`gate`), clean UX, and runtime proof so teams can ship AI features with confidence.
+
+---
+
+### Core Stack
+
+| Layer | Daily Drivers |
+| :--- | :--- |
+| **Frontend & Product** | `TypeScript` &middot; `React` &middot; `Next.js` &middot; `Svelte` &middot; `SolidJS` &middot; `Tailwind CSS` &middot; `Three.js` &middot; `Web Vitals` &middot; `Playwright` |
+| **Backend & Systems** | `Node.js` &middot; `Rust` &middot; `Tauri v2` &middot; `Go` &middot; `Elixir` &middot; `REST / tRPC / GraphQL` &middot; `PostgreSQL` &middot; `SQLite` |
+| **Applied AI & Tooling** | `MCP` &middot; `Deterministic Evals` &middot; `RAG & Context Engineering` &middot; `whisper.cpp / Ollama` &middot; `Claude / Gemini / Codex` |
+| **Infra & Observability** | `AWS` &middot; `Vercel` &middot; `OpenTelemetry` &middot; `Docker` &middot; `GitHub Actions` |
+
+<details>
+<summary>Recent public ship log (auto-synced every 6 hours)</summary>
+<br />
+
+<!-- SHIP-LOG:START -->
+| Date | Repository | Activity |
+| :--- | :--- | :--- |
+| `2026-12-20` | [**shadow-diff**](https://github.com/JFinchy/shadow-diff) | Pushed — Safe single-binary Go sidecar proxy for dual-source-of-… |
+| `2026-12-20` | [**rewind**](https://github.com/JFinchy/rewind) | Pushed — Execution Intelligence Workbench (AST ↔ OTel) |
+| `2026-12-20` | [**gate**](https://github.com/JFinchy/gate) | Pushed — Deterministic evals, PII guard & DAG testing |
+| `2026-12-17` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Branched — `fix-long-dictation` |
+| `2026-12-17` | [**shotlab**](https://github.com/JFinchy/shotlab) | Pushed — to `main` |
+| `2026-12-17` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Pushed — to `main` |
+<!-- SHIP-LOG:END -->
+
+</details>

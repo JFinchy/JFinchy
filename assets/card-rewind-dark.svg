@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="392" height="148" viewBox="0 0 392 148" role="img" aria-labelledby="riso-card-rewind-dark-title riso-card-rewind-dark-desc">
+  <title id="riso-card-rewind-dark-title">rewind — DEV ENABLEMENT · TRACING</title>
+  <desc id="riso-card-rewind-dark-desc">Bridges static ASTs and OpenTelemetry spans for fast incident triage and verifiable PR reviews.</desc>
+
+  <rect x="0.75" y="0.75" width="390.5" height="146.5" rx="6" fill="#0f131b" stroke="#f2f0e8" stroke-width="1.2" />
+
+  
+      <circle cx="34" cy="44" r="15" fill="none" stroke="#6c8cff" stroke-width="2" stroke-dasharray="72 22" />
+      <path d="M23 32 L19 40 L28 40" fill="none" stroke="#6c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M34 36 V44 L40 48" fill="none" stroke="#ff6b4a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+
+  <rect x="286" y="16" width="90" height="18" rx="3" fill="rgba(108, 140, 255, 0.11)" stroke="#6c8cff" stroke-width="1" />
+  <text x="331" y="28" text-anchor="middle" fill="#6c8cff" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700" letter-spacing="0.45">PUSHED TODAY</text>
+
+  <text x="68" y="34" fill="#f2f0e8" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="800" letter-spacing="-0.4">rewind</text>
+  <text x="68" y="51" fill="#8892a6" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.8" font-weight="600" letter-spacing="0.5">DEV ENABLEMENT · TRACING</text>
+
+  <text x="20" y="82" fill="#a6aebf" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Bridges static ASTs and OpenTelemetry spans for</text>
+  <text x="20" y="99" fill="#a6aebf" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">fast incident triage and verifiable PR reviews.</text>
+
+  
+    <rect x="20" y="114" width="72" height="20" rx="3" fill="rgba(108, 140, 255, 0.11)" stroke="rgba(108, 140, 255, 0.42)" stroke-width="0.9" />
+    <text x="56" y="127.5" text-anchor="middle" fill="#6c8cff" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="600">TypeScript</text>
+    <rect x="100" y="114" width="84" height="20" rx="3" fill="rgba(108, 140, 255, 0.11)" stroke="rgba(108, 140, 255, 0.42)" stroke-width="0.9" />
+    <text x="142" y="127.5" text-anchor="middle" fill="#6c8cff" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="600">Compiler AST</text>
+    <rect x="192" y="114" width="89" height="20" rx="3" fill="rgba(108, 140, 255, 0.11)" stroke="rgba(108, 140, 255, 0.42)" stroke-width="0.9" />
+    <text x="236.5" y="127.5" text-anchor="middle" fill="#6c8cff" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="600">OpenTelemetry</text>
+</svg>

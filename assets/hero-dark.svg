@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="204" viewBox="0 0 800 204" role="img" aria-labelledby="riso-hero-dark-title riso-hero-dark-desc">
+  <title id="riso-hero-dark-title">Jake Finch — Agentic Full-Stack Developer</title>
+  <desc id="riso-hero-dark-desc">Riso two-ink press masthead for Jake Finch (@JFinchy), a frontend-leaning full-stack developer building product software, dev tooling, and applied AI workflows.</desc>
+
+  <rect x="0.5" y="0.5" width="799" height="203" rx="6" fill="#0f131b" stroke="#f2f0e8" stroke-width="1.2" />
+  <rect x="1" y="1" width="520" height="5" fill="#6c8cff" />
+  <rect x="521" y="1" width="278" height="5" fill="#ff6b4a" />
+  <path d="M8 12 H16 M12 8 V16" stroke="#3c475e" stroke-width="0.9" />
+  <path d="M784 12 H792 M788 8 V16" stroke="#3c475e" stroke-width="0.9" />
+  <path d="M8 192 H16 M12 188 V196" stroke="#3c475e" stroke-width="0.9" />
+  <path d="M784 192 H792 M788 188 V196" stroke="#3c475e" stroke-width="0.9" />
+
+  <!-- Top identity line -->
+  <text x="28" y="38" fill="#f2f0e8" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.2">Jake Finch</text>
+  <text x="108" y="38" fill="#6c8cff" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700">@JFinchy</text>
+  <text x="176" y="38" fill="#8892a6" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5">· Roseville, CA · jakefinch.dev</text>
+
+  <!-- Tilted vermilion live shipping stamp (no duplicate heatmap/counts) -->
+  <g transform="translate(681.5, 34) rotate(-2.0)">
+    <rect x="-90.5" y="-14" width="181" height="26" rx="3" fill="rgba(255, 107, 74, 0.12)" stroke="#ff6b4a" stroke-width="1.35" />
+    <circle cx="-76.5" cy="-1" r="3.2" fill="#ff6b4a">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+    <text x="7" y="3" text-anchor="middle" fill="#ff6b4a" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.8" font-weight="700" letter-spacing="0.55">ACTIVE · PUSHED TODAY</text>
+  </g>
+
+  <!-- Heavy grotesque display headline -->
+  <text x="28" y="96" fill="#f2f0e8" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="35" font-weight="800" letter-spacing="-1.0">Agentic Full-Stack Developer</text>
+
+  <!-- Grounded, non-cheesy product + tooling + applied AI positioning -->
+  <text x="28" y="126" fill="#a6aebf" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Frontend-leaning builder crafting product software, dev tooling, and applied AI workflows.</text>
+  <text x="28" y="146" fill="#8892a6" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">Focused on practical software that clears bottlenecks and moves teams forward today.</text>
+
+  <!-- Bottom two-ink focus strip -->
+  <line x1="28" y1="164" x2="772" y2="164" stroke="#262f40" />
+  <circle cx="33" cy="183" r="3" fill="#6c8cff" />
+  <text x="43" y="187" fill="#f2f0e8" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600">Product Engineering</text>
+  <circle cx="204" cy="183" r="3" fill="#ff6b4a" />
+  <text x="214" y="187" fill="#f2f0e8" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600">Frontend &amp; UX Craft</text>
+  <circle cx="378" cy="183" r="3" fill="#6c8cff" />
+  <text x="388" y="187" fill="#f2f0e8" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600">Dev Tooling &amp; Enablement</text>
+  <circle cx="586" cy="183" r="3" fill="#ff6b4a" />
+  <text x="596" y="187" fill="#f2f0e8" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600">Applied AI Workflows</text>
+</svg>

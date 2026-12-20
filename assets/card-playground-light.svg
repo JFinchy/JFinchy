@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="392" height="148" viewBox="0 0 392 148" role="img" aria-labelledby="riso-card-playground-light-title riso-card-playground-light-desc">
+  <title id="riso-card-playground-light-title">playground — FRONTEND · 6 FRAMEWORKS</title>
+  <desc id="riso-card-playground-light-desc">One storefront benchmarked across React, Solid, Svelte, Next.js, Rust/WASM &amp; Elixir + Web Vitals.</desc>
+
+  <rect x="0.75" y="0.75" width="390.5" height="146.5" rx="6" fill="#f6f4ee" stroke="#141824" stroke-width="1.2" />
+
+  
+      <polygon points="34,26 50,35 50,53 34,62 18,53 18,35" fill="none" stroke="#1836d9" stroke-width="2" />
+      <polygon points="34,33 44,39 44,50 34,56 24,50 24,39" fill="rgba(207, 55, 28, 0.08)" stroke="#cf371c" stroke-width="1.7" />
+      <circle cx="34" cy="44.5" r="2.8" fill="#1836d9" />
+
+  <rect x="310" y="16" width="66" height="18" rx="3" fill="rgba(24, 54, 217, 0.08)" stroke="#1836d9" stroke-width="1" />
+  <text x="343" y="28" text-anchor="middle" fill="#1836d9" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700" letter-spacing="0.45">FEATURED</text>
+
+  <text x="68" y="34" fill="#141824" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="800" letter-spacing="-0.4">playground</text>
+  <text x="68" y="51" fill="#5a6275" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.8" font-weight="600" letter-spacing="0.5">FRONTEND · 6 FRAMEWORKS</text>
+
+  <text x="20" y="82" fill="#464e62" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">One storefront benchmarked across React, Solid,</text>
+  <text x="20" y="99" fill="#464e62" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Svelte, Next.js, Rust/WASM &amp; Elixir + Web Vitals.</text>
+
+  
+    <rect x="20" y="114" width="72" height="20" rx="3" fill="rgba(24, 54, 217, 0.08)" stroke="rgba(24, 54, 217, 0.34)" stroke-width="0.9" />
+    <text x="56" y="127.5" text-anchor="middle" fill="#1836d9" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="600">TypeScript</text>
+    <rect x="100" y="114" width="66" height="20" rx="3" fill="rgba(24, 54, 217, 0.08)" stroke="rgba(24, 54, 217, 0.34)" stroke-width="0.9" />
+    <text x="133" y="127.5" text-anchor="middle" fill="#1836d9" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="600">Rust/WASM</text>
+    <rect x="174" y="114" width="95" height="20" rx="3" fill="rgba(24, 54, 217, 0.08)" stroke="rgba(24, 54, 217, 0.34)" stroke-width="0.9" />
+    <text x="221.5" y="127.5" text-anchor="middle" fill="#1836d9" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="600">tRPC · GraphQL</text>
+</svg>

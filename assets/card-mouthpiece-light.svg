@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="392" height="148" viewBox="0 0 392 148" role="img" aria-labelledby="riso-card-mouthpiece-light-title riso-card-mouthpiece-light-desc">
+  <title id="riso-card-mouthpiece-light-title">mouthpiece — DEV TOOLING · LIVE SITE ↗</title>
+  <desc id="riso-card-mouthpiece-light-desc">Private on-device Apple Silicon dictation in Rust for Slack, terminals, and coding agents via MCP.</desc>
+
+  <rect x="0.75" y="0.75" width="390.5" height="146.5" rx="6" fill="#f6f4ee" stroke="#141824" stroke-width="1.2" />
+
+  
+      <rect x="20" y="39" width="4" height="12" rx="2" fill="#1836d9" />
+      <rect x="27" y="31" width="4" height="28" rx="2" fill="#cf371c" />
+      <rect x="34" y="25" width="4" height="40" rx="2" fill="#1836d9" />
+      <rect x="41" y="33" width="4" height="24" rx="2" fill="#cf371c" />
+      <rect x="48" y="39" width="4" height="12" rx="2" fill="#1836d9" />
+
+  <rect x="310" y="16" width="66" height="18" rx="3" fill="rgba(207, 55, 28, 0.08)" stroke="#cf371c" stroke-width="1" />
+  <text x="343" y="28" text-anchor="middle" fill="#cf371c" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700" letter-spacing="0.45">LIVE APP</text>
+
+  <text x="68" y="34" fill="#141824" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="800" letter-spacing="-0.4">mouthpiece</text>
+  <text x="68" y="51" fill="#5a6275" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.8" font-weight="600" letter-spacing="0.5">DEV TOOLING · LIVE SITE ↗</text>
+
+  <text x="20" y="82" fill="#464e62" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Private on-device Apple Silicon dictation in Rust</text>
+  <text x="20" y="99" fill="#464e62" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">for Slack, terminals, and coding agents via MCP.</text>
+
+  
+    <rect x="20" y="114" width="37" height="20" rx="3" fill="rgba(24, 54, 217, 0.08)" stroke="rgba(24, 54, 217, 0.34)" stroke-width="0.9" />
+    <text x="38.5" y="127.5" text-anchor="middle" fill="#1836d9" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="600">Rust</text>
+    <rect x="65" y="114" width="60" height="20" rx="3" fill="rgba(24, 54, 217, 0.08)" stroke="rgba(24, 54, 217, 0.34)" stroke-width="0.9" />
+    <text x="95" y="127.5" text-anchor="middle" fill="#1836d9" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="600">Tauri v2</text>
+    <rect x="133" y="114" width="124" height="20" rx="3" fill="rgba(24, 54, 217, 0.08)" stroke="rgba(24, 54, 217, 0.34)" stroke-width="0.9" />
+    <text x="195" y="127.5" text-anchor="middle" fill="#1836d9" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="600">Whisper Metal · MCP</text>
+</svg>

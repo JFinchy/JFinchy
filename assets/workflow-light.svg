@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="284" viewBox="0 0 800 284" role="img" aria-labelledby="riso-workflow-light-title riso-workflow-light-desc">
+  <title id="riso-workflow-light-title">How I Ship Product-Driven Software</title>
+  <desc id="riso-workflow-light-desc">Four connected stages from finding real product bottlenecks through frontend UX craft, developer tooling enablement, and applied AI guardrails, looping real usage back into the next iteration.</desc>
+  <defs>
+    <marker id="riso-workflow-light-arrow-cobalt" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#1836d9" />
+    </marker>
+    <marker id="riso-workflow-light-arrow-vermilion" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+      <polygon points="0 0, 8 3, 0 6" fill="#cf371c" />
+    </marker>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="799" height="283" rx="6" fill="#f6f4ee" stroke="#141824" stroke-width="1.2" />
+  <path d="M8 12 H16 M12 8 V16" stroke="#b8b2a2" stroke-width="0.9" />
+  <path d="M784 12 H792 M788 8 V16" stroke="#b8b2a2" stroke-width="0.9" />
+  <path d="M8 272 H16 M12 268 V276" stroke="#b8b2a2" stroke-width="0.9" />
+  <path d="M784 272 H792 M788 268 V276" stroke="#b8b2a2" stroke-width="0.9" />
+
+  <text x="24" y="38" fill="#141824" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" letter-spacing="-0.35">How I ship</text>
+  <text x="132" y="37" fill="#464e62" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Boring determinism where it counts. Modern AI where it multiplies.</text>
+  <text x="776" y="37" text-anchor="end" fill="#1836d9" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9" font-weight="700" letter-spacing="0.6">PLATE 02</text>
+
+  <line x1="196" y1="128" x2="214" y2="128" stroke="#1836d9" stroke-width="1.4" marker-end="url(#riso-workflow-light-arrow-cobalt)" />
+  <line x1="388" y1="128" x2="406" y2="128" stroke="#1836d9" stroke-width="1.4" marker-end="url(#riso-workflow-light-arrow-cobalt)" />
+  <line x1="580" y1="128" x2="598" y2="128" stroke="#1836d9" stroke-width="1.4" marker-end="url(#riso-workflow-light-arrow-cobalt)" />
+  <path d="M 686 192 V 224 Q 686 232 678 232 H 118 Q 110 232 110 224 V 194" fill="none" stroke="#cf371c" stroke-width="1.35" stroke-dasharray="5 4" marker-end="url(#riso-workflow-light-arrow-vermilion)" />
+
+  <rect x="260" y="208" width="280" height="16" rx="3" fill="#f6f4ee" />
+  <text x="400" y="219" text-anchor="middle" fill="#cf371c" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700" letter-spacing="0.6">REAL USAGE FEEDS THE NEXT ITERATION</text>
+
+
+  <g>
+    <rect x="24" y="64" width="172" height="128" rx="6" fill="#f6f4ee" />
+    <rect x="24" y="64" width="172" height="128" rx="6" fill="#f6f4ee" stroke="#141824" stroke-width="1.1" />
+    <rect x="36" y="76" width="56" height="16" rx="2" fill="rgba(24, 54, 217, 0.08)" />
+    <text x="64" y="87" text-anchor="middle" fill="#1836d9" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8" font-weight="700" letter-spacing="0.5">PRODUCT</text>
+    <text x="110" y="118" text-anchor="middle" fill="#141824" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Find Bottleneck</text>
+    <text x="110" y="138" text-anchor="middle" fill="#464e62" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">real user &amp; team drag</text>
+    <line x1="36" y1="156" x2="184" y2="156" stroke="#d8d3c6" />
+    <text x="110" y="174" text-anchor="middle" fill="#5a6275" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.6">shotlab · morning-pod</text>
+  </g>
+  <g>
+    <rect x="216" y="64" width="172" height="128" rx="6" fill="#f6f4ee" />
+    <rect x="216" y="64" width="172" height="128" rx="6" fill="#f6f4ee" stroke="#141824" stroke-width="1.1" />
+    <rect x="228" y="76" width="62" height="16" rx="2" fill="rgba(24, 54, 217, 0.08)" />
+    <text x="259" y="87" text-anchor="middle" fill="#1836d9" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8" font-weight="700" letter-spacing="0.5">FRONTEND</text>
+    <text x="302" y="118" text-anchor="middle" fill="#141824" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Build Clean UX</text>
+    <text x="302" y="138" text-anchor="middle" fill="#464e62" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">fast web, UX &amp; perf</text>
+    <line x1="228" y1="156" x2="376" y2="156" stroke="#d8d3c6" />
+    <text x="302" y="174" text-anchor="middle" fill="#5a6275" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.6">playground · stack-explorer</text>
+  </g>
+  <g>
+    <rect x="408" y="64" width="172" height="128" rx="6" fill="#f6f4ee" />
+    <rect x="408" y="64" width="172" height="128" rx="6" fill="#f6f4ee" stroke="#141824" stroke-width="1.1" />
+    <rect x="420" y="76" width="74" height="16" rx="2" fill="rgba(24, 54, 217, 0.08)" />
+    <text x="457" y="87" text-anchor="middle" fill="#1836d9" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8" font-weight="700" letter-spacing="0.5">ENABLEMENT</text>
+    <text x="494" y="118" text-anchor="middle" fill="#141824" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Ship Dev Tools</text>
+    <text x="494" y="138" text-anchor="middle" fill="#464e62" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">local-first ergonomics</text>
+    <line x1="420" y1="156" x2="568" y2="156" stroke="#d8d3c6" />
+    <text x="494" y="174" text-anchor="middle" fill="#5a6275" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.6">mouthpiece · tag</text>
+  </g>
+  <g>
+    <rect x="600" y="64" width="172" height="128" rx="6" fill="#f6f4ee" />
+    <rect x="600" y="64" width="172" height="128" rx="6" fill="rgba(207, 55, 28, 0.08)" stroke="#cf371c" stroke-width="1.4" />
+    <rect x="612" y="76" width="74" height="16" rx="2" fill="rgba(207, 55, 28, 0.08)" />
+    <text x="649" y="87" text-anchor="middle" fill="#cf371c" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8" font-weight="700" letter-spacing="0.5">APPLIED AI</text>
+    <text x="686" y="118" text-anchor="middle" fill="#cf371c" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Wire Guardrails</text>
+    <text x="686" y="138" text-anchor="middle" fill="#464e62" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">evals, PII &amp; traces</text>
+    <line x1="612" y1="156" x2="760" y2="156" stroke="#d8d3c6" />
+    <text x="686" y="174" text-anchor="middle" fill="#5a6275" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.6">gate · rewind · shadow-diff</text>
+  </g>
+
+  <line x1="24" y1="252" x2="776" y2="252" stroke="#d8d3c6" />
+  <text x="24" y="270" fill="#5a6275" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700" letter-spacing="0.8">LEGEND</text>
+  <line x1="96" y1="266" x2="124" y2="266" stroke="#1836d9" stroke-width="1.4" marker-end="url(#riso-workflow-light-arrow-cobalt)" />
+  <text x="132" y="270" fill="#464e62" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">Delivery path</text>
+  <line x1="236" y1="266" x2="264" y2="266" stroke="#cf371c" stroke-width="1.35" stroke-dasharray="5 4" marker-end="url(#riso-workflow-light-arrow-vermilion)" />
+  <text x="272" y="270" fill="#464e62" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">Product feedback</text>
+  <rect x="404" y="260" width="16" height="12" rx="2" fill="rgba(207, 55, 28, 0.08)" stroke="#cf371c" stroke-width="1.2" />
+  <text x="428" y="270" fill="#464e62" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">Applied AI multiplier</text>
+</svg>
