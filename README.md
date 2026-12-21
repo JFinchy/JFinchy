@@ -73,12 +73,12 @@
 <!-- SHIP-LOG:START -->
 | Date | Repository | Activity |
 | :--- | :--- | :--- |
-| `2026-12-20` | [**shadow-diff**](https://github.com/JFinchy/shadow-diff) | Pushed — Safe single-binary Go sidecar proxy for dual-source-of-… |
-| `2026-12-20` | [**rewind**](https://github.com/JFinchy/rewind) | Pushed — Execution Intelligence Workbench (AST ↔ OTel) |
-| `2026-12-20` | [**gate**](https://github.com/JFinchy/gate) | Pushed — Deterministic evals, PII guard & DAG testing |
 | `2026-12-17` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Branched — `fix-long-dictation` |
 | `2026-12-17` | [**shotlab**](https://github.com/JFinchy/shotlab) | Pushed — to `main` |
 | `2026-12-17` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Pushed — to `main` |
+| `2026-12-17` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Pushed — to `fix-long-dictation` |
+| `2026-12-17` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Merged PR — #3 (`fix-long-dictation`) |
+| `2026-12-17` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Opened PR — #3 (`fix-long-dictation`) |
 <!-- SHIP-LOG:END -->
 
 </details>
