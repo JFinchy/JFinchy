@@ -73,12 +73,12 @@
 <!-- SHIP-LOG:START -->
 | Date | Repository | Activity |
 | :--- | :--- | :--- |
-| `2026-12-21` | [**stack-explorer**](https://github.com/JFinchy/stack-explorer) | Pushed — Interactive AWS & browser rendering visualizer |
-| `2026-12-21` | [**rewind**](https://github.com/JFinchy/rewind) | Pushed — Execution Intelligence Workbench (AST ↔ OTel) |
-| `2026-12-21` | [**shadow-diff**](https://github.com/JFinchy/shadow-diff) | Pushed — Safe single-binary Go sidecar proxy for dual-source-of-… |
+| `2026-12-20` | [**rewind**](https://github.com/JFinchy/rewind) | Branched — `main` |
 | `2026-12-20` | [**shadow-diff**](https://github.com/JFinchy/shadow-diff) | Pushed — to `main` |
 | `2026-12-17` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Branched — `fix-long-dictation` |
 | `2026-12-17` | [**shotlab**](https://github.com/JFinchy/shotlab) | Pushed — to `main` |
+| `2026-12-17` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Pushed — to `main` |
+| `2026-12-17` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Pushed — to `fix-long-dictation` |
 <!-- SHIP-LOG:END -->
 
 </details>
