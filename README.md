@@ -73,12 +73,12 @@
 <!-- SHIP-LOG:START -->
 | Date | Repository | Activity |
 | :--- | :--- | :--- |
-| `2026-12-20` | [**rewind**](https://github.com/JFinchy/rewind) | Branched — `main` |
+| `2026-12-21` | [**gate**](https://github.com/JFinchy/gate) | Pushed — to `main` |
 | `2026-12-20` | [**shadow-diff**](https://github.com/JFinchy/shadow-diff) | Pushed — to `main` |
+| `2026-12-20` | [**rewind**](https://github.com/JFinchy/rewind) | Pushed — to `main` |
+| `2026-12-20` | [**rewind**](https://github.com/JFinchy/rewind) | Branched — `main` |
 | `2026-12-17` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Branched — `fix-long-dictation` |
 | `2026-12-17` | [**shotlab**](https://github.com/JFinchy/shotlab) | Pushed — to `main` |
-| `2026-12-17` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Pushed — to `main` |
-| `2026-12-17` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Pushed — to `fix-long-dictation` |
 <!-- SHIP-LOG:END -->
 
 </details>
