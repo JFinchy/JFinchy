@@ -75,10 +75,10 @@
 | :--- | :--- | :--- |
 | `2026-12-23` | [**shadow-diff**](https://github.com/JFinchy/shadow-diff) | Pushed — Safe single-binary Go sidecar proxy for dual-source-of-… |
 | `2026-12-22` | [**shadow-diff**](https://github.com/JFinchy/shadow-diff) | Pushed — to `main` |
+| `2026-12-23` | [**rewind**](https://github.com/JFinchy/rewind) | Opened PR — #1 (`JFinchy/rewind-investigate-lens`) |
 | `2026-12-20` | [**rewind**](https://github.com/JFinchy/rewind) | Pushed — to `main` |
 | `2026-12-21` | [**gate**](https://github.com/JFinchy/gate) | Pushed — to `main` |
 | `2026-12-20` | [**rewind**](https://github.com/JFinchy/rewind) | Branched — `main` |
-| `2026-12-17` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Branched — `fix-long-dictation` |
 <!-- SHIP-LOG:END -->
 
 </details>
