@@ -73,12 +73,12 @@
 <!-- SHIP-LOG:START -->
 | Date | Repository | Activity |
 | :--- | :--- | :--- |
+| `2026-12-24` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Merged PR — #4 (`clipboard-workbench`) |
+| `2026-12-24` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Opened PR — #4 (`clipboard-workbench`) |
 | `2026-12-22` | [**shadow-diff**](https://github.com/JFinchy/shadow-diff) | Pushed — to `main` |
 | `2026-12-23` | [**rewind**](https://github.com/JFinchy/rewind) | Merged PR — #1 (`JFinchy/rewind-investigate-lens`) |
 | `2026-12-23` | [**rewind**](https://github.com/JFinchy/rewind) | Opened PR — #1 (`JFinchy/rewind-investigate-lens`) |
 | `2026-12-20` | [**rewind**](https://github.com/JFinchy/rewind) | Pushed — to `main` |
-| `2026-12-21` | [**gate**](https://github.com/JFinchy/gate) | Pushed — to `main` |
-| `2026-12-20` | [**rewind**](https://github.com/JFinchy/rewind) | Branched — `main` |
 <!-- SHIP-LOG:END -->
 
 </details>
