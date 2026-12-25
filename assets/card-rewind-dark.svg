@@ -9,8 +9,8 @@
       <path d="M23 32 L19 40 L28 40" fill="none" stroke="#6c8cff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
       <path d="M34 36 V44 L40 48" fill="none" stroke="#ff6b4a" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
 
-  <rect x="286" y="16" width="90" height="18" rx="3" fill="rgba(108, 140, 255, 0.11)" stroke="#6c8cff" stroke-width="1" />
-  <text x="331" y="28" text-anchor="middle" fill="#6c8cff" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700" letter-spacing="0.45">PUSHED TODAY</text>
+  <rect x="280" y="16" width="96" height="18" rx="3" fill="rgba(108, 140, 255, 0.11)" stroke="#6c8cff" stroke-width="1" />
+  <text x="328" y="28" text-anchor="middle" fill="#6c8cff" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700" letter-spacing="0.45">PUSHED 1D AGO</text>
 
   <text x="68" y="34" fill="#f2f0e8" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="800" letter-spacing="-0.4">rewind</text>
   <text x="68" y="51" fill="#8892a6" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.8" font-weight="600" letter-spacing="0.5">DEV ENABLEMENT · TRACING</text>
