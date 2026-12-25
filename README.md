@@ -73,8 +73,8 @@
 <!-- SHIP-LOG:START -->
 | Date | Repository | Activity |
 | :--- | :--- | :--- |
-| `2026-12-25` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Pushed — On-device dictation for Apple Silicon & agents |
-| `2026-12-24` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Pushed — to `main` |
+| `2026-12-25` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Pushed — to `main` |
+| `2026-12-23` | [**rewind**](https://github.com/JFinchy/rewind) | Pushed — to `main` |
 | `2026-12-24` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Branched — `clipboard-workbench` |
 | `2026-12-24` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Merged PR — #4 (`clipboard-workbench`) |
 | `2026-12-24` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Opened PR — #4 (`clipboard-workbench`) |
