@@ -73,12 +73,12 @@
 <!-- SHIP-LOG:START -->
 | Date | Repository | Activity |
 | :--- | :--- | :--- |
-| `2026-12-25` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Pushed — to `main` |
-| `2026-12-23` | [**rewind**](https://github.com/JFinchy/rewind) | Pushed — to `main` |
-| `2026-12-24` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Branched — `clipboard-workbench` |
-| `2026-12-24` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Merged PR — #4 (`clipboard-workbench`) |
-| `2026-12-24` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Opened PR — #4 (`clipboard-workbench`) |
-| `2026-12-22` | [**shadow-diff**](https://github.com/JFinchy/shadow-diff) | Pushed — to `main` |
+| `2026-12-25` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Pushed — On-device dictation for Apple Silicon & agents |
+| `2026-12-25` | [**shotlab**](https://github.com/JFinchy/shotlab) | Branched — `feat/premier-roll-short-game` |
+| `2026-12-25` | [**shotlab**](https://github.com/JFinchy/shotlab) | Merged PR — #9 (`feat/premier-roll-short-game`) |
+| `2026-12-25` | [**shotlab**](https://github.com/JFinchy/shotlab) | Opened PR — #9 (`feat/premier-roll-short-game`) |
+| `2026-12-25` | [**gate**](https://github.com/JFinchy/gate) | Merged PR — #1 (`feat/sprints-4-5-audit-hardening`) |
+| `2026-12-25` | [**gate**](https://github.com/JFinchy/gate) | Opened PR — #1 (`feat/sprints-4-5-audit-hardening`) |
 <!-- SHIP-LOG:END -->
 
 </details>
