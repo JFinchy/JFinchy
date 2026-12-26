@@ -73,12 +73,12 @@
 <!-- SHIP-LOG:START -->
 | Date | Repository | Activity |
 | :--- | :--- | :--- |
+| `2026-12-25` | [**gate**](https://github.com/JFinchy/gate) | Branched — `feat/sprints-4-5-audit-hardening` |
 | `2026-12-25` | [**shotlab**](https://github.com/JFinchy/shotlab) | Pushed — to `feat/premier-roll-short-game` |
 | `2026-12-25` | [**shotlab**](https://github.com/JFinchy/shotlab) | Branched — `feat/premier-roll-short-game` |
 | `2026-12-25` | [**shotlab**](https://github.com/JFinchy/shotlab) | Merged PR — #9 (`feat/premier-roll-short-game`) |
 | `2026-12-25` | [**shotlab**](https://github.com/JFinchy/shotlab) | Opened PR — #9 (`feat/premier-roll-short-game`) |
 | `2026-12-25` | [**gate**](https://github.com/JFinchy/gate) | Merged PR — #1 (`feat/sprints-4-5-audit-hardening`) |
-| `2026-12-25` | [**gate**](https://github.com/JFinchy/gate) | Opened PR — #1 (`feat/sprints-4-5-audit-hardening`) |
 <!-- SHIP-LOG:END -->
 
 </details>
