@@ -73,7 +73,7 @@
 <!-- SHIP-LOG:START -->
 | Date | Repository | Activity |
 | :--- | :--- | :--- |
-| `2026-12-25` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Pushed — On-device dictation for Apple Silicon & agents |
+| `2026-12-25` | [**shotlab**](https://github.com/JFinchy/shotlab) | Pushed — to `feat/premier-roll-short-game` |
 | `2026-12-25` | [**shotlab**](https://github.com/JFinchy/shotlab) | Branched — `feat/premier-roll-short-game` |
 | `2026-12-25` | [**shotlab**](https://github.com/JFinchy/shotlab) | Merged PR — #9 (`feat/premier-roll-short-game`) |
 | `2026-12-25` | [**shotlab**](https://github.com/JFinchy/shotlab) | Opened PR — #9 (`feat/premier-roll-short-game`) |
