@@ -73,12 +73,12 @@
 <!-- SHIP-LOG:START -->
 | Date | Repository | Activity |
 | :--- | :--- | :--- |
-| `2026-12-29` | [**shadow-diff**](https://github.com/JFinchy/shadow-diff) | Pushed — Safe single-binary Go sidecar proxy for dual-source-of-… |
+| `2026-12-29` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Opened PR — #6 (`prompter`) |
+| `2026-12-29` | [**morning-pod**](https://github.com/JFinchy/morning-pod) | Merged PR — #275 (`JFinchy/docs-mark-repo-deprecated`) |
+| `2026-12-29` | [**morning-pod**](https://github.com/JFinchy/morning-pod) | Opened PR — #275 (`JFinchy/docs-mark-repo-deprecated`) |
+| `2026-12-29` | [**shadow-diff**](https://github.com/JFinchy/shadow-diff) | Pushed — to `main` |
+| `2026-12-29` | [**stack-explorer**](https://github.com/JFinchy/stack-explorer) | Branched — `start-here-and-ai-tabs` |
 | `2026-12-29` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Pushed — to `clipboard-compression` |
-| `2026-12-29` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Branched — `clipboard-compression` |
-| `2026-12-29` | [**gate**](https://github.com/JFinchy/gate) | Branched — `feat/v0.2-sprints-6-8` |
-| `2026-12-28` | [**screen-reflection**](https://github.com/JFinchy/screen-reflection) | Branched — `docs/readme-diagram` |
-| `2026-12-29` | [**stack-explorer**](https://github.com/JFinchy/stack-explorer) | Merged PR — #1 (`start-here-and-ai-tabs`) |
 <!-- SHIP-LOG:END -->
 
 </details>
