@@ -73,12 +73,12 @@
 <!-- SHIP-LOG:START -->
 | Date | Repository | Activity |
 | :--- | :--- | :--- |
-| `2026-12-27` | [**shotlab**](https://github.com/JFinchy/shotlab) | Merged PR — #10 (`feat/wedge-sand-look`) |
-| `2026-12-27` | [**shotlab**](https://github.com/JFinchy/shotlab) | Opened PR — #10 (`feat/wedge-sand-look`) |
-| `2026-12-26` | [**rewind**](https://github.com/JFinchy/rewind) | Branched — `JFinchy/continue-rewind-phase-work` |
-| `2026-12-25` | [**gate**](https://github.com/JFinchy/gate) | Pushed — to `main` |
-| `2026-12-25` | [**shotlab**](https://github.com/JFinchy/shotlab) | Pushed — to `main` |
-| `2026-12-25` | [**gate**](https://github.com/JFinchy/gate) | Branched — `feat/sprints-4-5-audit-hardening` |
+| `2026-12-29` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Merged PR — #5 (`clipboard-compression`) |
+| `2026-12-29` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Opened PR — #5 (`clipboard-compression`) |
+| `2026-12-29` | [**gate**](https://github.com/JFinchy/gate) | Merged PR — #2 (`feat/v0.2-sprints-6-8`) |
+| `2026-12-29` | [**gate**](https://github.com/JFinchy/gate) | Opened PR — #2 (`feat/v0.2-sprints-6-8`) |
+| `2026-12-29` | [**screen-reflection**](https://github.com/JFinchy/screen-reflection) | Merged PR — #3 (`docs/readme-diagram`) |
+| `2026-12-28` | [**screen-reflection**](https://github.com/JFinchy/screen-reflection) | Opened PR — #3 (`docs/readme-diagram`) |
 <!-- SHIP-LOG:END -->
 
 </details>
