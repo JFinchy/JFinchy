@@ -387,7 +387,7 @@ function renderChip(id, label, accentRole, mode) {
 }
 
 /**
- * 3. CLICKABLE TWO-INK FLAGSHIP PROJECT CARDS (392 x 148, 2x2 side-by-side)
+ * 3. CLICKABLE TWO-INK FLAGSHIP PROJECT CARDS (392 x 148, 2x3 side-by-side)
  */
 const FLAGSHIP_CARDS = [
   {
@@ -448,6 +448,35 @@ const FLAGSHIP_CARDS = [
       <circle cx="34" cy="61" r="3.6" fill="${t.cobalt}" />
       <circle cx="22" cy="29" r="4.6" fill="${t.cobalt}" />
       <circle cx="46" cy="29" r="4" fill="none" stroke="${t.vermilion}" stroke-width="2" />`,
+  },
+  {
+    id: 'tags',
+    title: 'tags',
+    badge: 'BROWSER UX · CHROME EXTENSIONS',
+    line1: 'Tagged finds, tags and saves your tabs. No Twins',
+    line2: 'stops duplicates and is in the Chrome Web Store.',
+    tags: ['TypeScript', 'WXT', 'Playwright'],
+    defaultStamp: 'ACTIVE',
+    stampAccent: 'vermilion',
+    glyph: (t) => `
+      <path d="M25 34 H38 L51 47 L39 61 L25 47 Z" fill="none" stroke="${t.vermilion}" stroke-width="1.8" stroke-linejoin="round" />
+      <path d="M18 27 H31 L44 40 L32 54 L18 40 Z" fill="${t.paper}" stroke="${t.cobalt}" stroke-width="2.2" stroke-linejoin="round" />
+      <circle cx="25" cy="34" r="2.6" fill="${t.cobalt}" />`,
+  },
+  {
+    id: 'shotlab',
+    title: 'shotlab',
+    badge: 'GOLF TECH · SIM & STREAMING',
+    line1: 'Offline launch monitor coaching, a 3D Game Lab',
+    line2: 'and OBS overlays. Takes shots from any connector.',
+    tags: ['Electron', 'Three.js', 'SQLite'],
+    defaultStamp: 'OPEN SOURCE',
+    stampAccent: 'cobalt',
+    glyph: (t) => `
+      <path d="M18 62 H50" fill="none" stroke="${t.cobalt}" stroke-width="2" stroke-linecap="round" />
+      <path d="M41 62 V27" fill="none" stroke="${t.cobalt}" stroke-width="2" stroke-linecap="round" />
+      <path d="M41 28 L23 34 L41 41 Z" fill="${t.vermilionSoft}" stroke="${t.vermilion}" stroke-width="1.8" stroke-linejoin="round" />
+      <circle cx="27" cy="56" r="4.6" fill="${t.cobalt}" />`,
   },
 ];
 
@@ -672,6 +701,7 @@ async function main() {
     { id: 'portfolio', label: 'jakefinch.dev ↗', role: 'vermilion' },
     { id: 'mouthpiece', label: 'Mouthpiece ↗', role: 'cobalt' },
     { id: 'stack-explorer', label: 'Stack Explorer ↗', role: 'cobalt' },
+    { id: 'no-twins', label: 'No Twins ↗', role: 'cobalt' },
     { id: 'linkedin', label: 'LinkedIn ↗', role: 'ink' },
     { id: 'email', label: 'Email', role: 'ink' },
   ];

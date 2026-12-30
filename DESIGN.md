@@ -30,6 +30,6 @@ GitHub strips external `@import` fonts inside `<img>`-rendered SVGs, so every SV
 ## GitHub Profile Constraints & Patterns
 
 - **Dual-theme switching:** Every SVG ships as `-light.svg` and `-dark.svg` inside native `<picture><source media="(prefers-color-scheme: ...)">`.
-- **Native clickability without JS:** Action chips and 2×2 flagship cards (`392 × 148`) are emitted as separate SVGs wrapped in individual `<a>` tags so every button and card clicks cleanly on desktop and stacks cleanly on mobile.
+- **Native clickability without JS:** Action chips and 2×3 flagship cards (`392 × 148`) are emitted as separate SVGs wrapped in individual `<a>` tags so every button and card clicks cleanly on desktop and stacks cleanly on mobile.
 - **No duplicate GitHub vitals:** Intentionally omits a redundant contribution heatmap and repo-count deck so GitHub's native pinned repos and contribution graph right below `README.md` carry that signal cleanly.
 - **Accessible SVG contract:** Every plate carries `role="img"`, `aria-labelledby`, `<title>` as first child before `<defs>`, and `<desc>`.

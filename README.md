@@ -10,6 +10,7 @@
   <a href="https://www.jakefinch.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/chip-portfolio-light.svg" /><img alt="jakefinch.dev" src="./assets/chip-portfolio-light.svg" /></picture></a>&nbsp;
   <a href="https://jfinchy.github.io/mouthpiece/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-mouthpiece-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/chip-mouthpiece-light.svg" /><img alt="Mouthpiece Live" src="./assets/chip-mouthpiece-light.svg" /></picture></a>&nbsp;
   <a href="https://jfinchy.github.io/stack-explorer/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-stack-explorer-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/chip-stack-explorer-light.svg" /><img alt="Stack Explorer Live" src="./assets/chip-stack-explorer-light.svg" /></picture></a>&nbsp;
+  <a href="https://chromewebstore.google.com/detail/no-twins-stop-duplicate-t/eoaeamkgdgnmfgfdkkmffhmpncfjidfo"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-no-twins-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/chip-no-twins-light.svg" /><img alt="No Twins in the Chrome Web Store" src="./assets/chip-no-twins-light.svg" /></picture></a>&nbsp;
   <a href="https://www.linkedin.com/in/JacobFinch"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/chip-linkedin-light.svg" /><img alt="LinkedIn" src="./assets/chip-linkedin-light.svg" /></picture></a>&nbsp;
   <a href="mailto:JacobDavidFinch@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/chip-email-light.svg" /><img alt="Email" src="./assets/chip-email-light.svg" /></picture></a>
 </p>
@@ -28,13 +29,16 @@
   <a href="https://github.com/JFinchy/plumb"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-plumb-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-plumb-light.svg" /><img alt="plumb — Execution Intelligence Workbench" src="./assets/card-plumb-light.svg" width="392" /></picture></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/JFinchy/tags"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-tags-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-tags-light.svg" /><img alt="tags — Tagged and No Twins Chrome extensions" src="./assets/card-tags-light.svg" width="392" /></picture></a>&nbsp;
+  <a href="https://github.com/JFinchy/shotlab"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-shotlab-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-shotlab-light.svg" /><img alt="shotlab — golf launch monitor analytics" src="./assets/card-shotlab-light.svg" width="392" /></picture></a>
+</p>
+
 #### More Products, Tooling & Labs
 
 | Project | Focus | What It Solves |
 | :--- | :--- | :--- |
 | **[stack-explorer](https://github.com/JFinchy/stack-explorer)** ([live &#8599;](https://jfinchy.github.io/stack-explorer/)) | `Frontend & Systems` | Offline interactive visualizer tracing a request through AWS, browser rendering, and CI/CD. |
-| **[shotlab](https://github.com/JFinchy/shotlab)** | `Product & 3D` | Desktop launch-monitor analytics, causal coaching, 11 OBS overlays, and a Three.js 3D Game Lab. |
-| **[tags](https://github.com/JFinchy/tags)** ([No Twins &#8599;](https://chromewebstore.google.com/detail/no-twins-stop-duplicate-t/eoaeamkgdgnmfgfdkkmffhmpncfjidfo)) | `Browser UX` | Two Chrome extensions for people with too many tabs: Tagged finds and saves them, No Twins stops duplicates. |
 | **[screen-reflection](https://github.com/JFinchy/screen-reflection)** | `macOS Utility` | Menu bar app in Rust that shares just a framed zone of your screen in Slack Huddle, Zoom or Meet. |
 | **[shadow-diff](https://github.com/JFinchy/shadow-diff)** | `API Migrations` | Single-binary Go sidecar that compares a new API with the legacy one on sampled reads, with a CI cutover gate. |
 
