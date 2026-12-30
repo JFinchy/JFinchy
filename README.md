@@ -26,7 +26,7 @@
 
 <p align="center">
   <a href="https://github.com/JFinchy/gate"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-gate-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-gate-light.svg" /><img alt="gate — deterministic AI verification and guardrails" src="./assets/card-gate-light.svg" width="392" /></picture></a>&nbsp;
-  <a href="https://github.com/JFinchy/rewind"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-rewind-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-rewind-light.svg" /><img alt="rewind — Execution Intelligence Workbench" src="./assets/card-rewind-light.svg" width="392" /></picture></a>
+  <a href="https://github.com/JFinchy/plumb"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-plumb-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/card-plumb-light.svg" /><img alt="plumb — Execution Intelligence Workbench" src="./assets/card-plumb-light.svg" width="392" /></picture></a>
 </p>
 
 #### More Products, Tooling & Labs
@@ -36,8 +36,9 @@
 | **[stack-explorer](https://github.com/JFinchy/stack-explorer)** ([live &#8599;](https://jfinchy.github.io/stack-explorer/)) | `Frontend & Systems` | Offline interactive visualizer tracing a request through AWS, browser rendering, and CI/CD. |
 | **[shotlab](https://github.com/JFinchy/shotlab)** | `Product & 3D` | Desktop launch-monitor analytics, causal coaching, 11 OBS overlays, and a Three.js 3D Game Lab. |
 | **[morning-pod](https://github.com/JFinchy/morning-pod)** ([live &#8599;](https://morning-podcast.vercel.app)) | `Applied AI Product` | Next.js 15 + Bun AI podcast generator with 48-combo Playwright E2E and WCAG-AA UI *(TTS upgrade next)*. |
-| **[tag](https://github.com/JFinchy/tag)** | `Dev / Browser UX` | Smart browser tab grouping, auto-suspension, and memory tracking extension *(opening up soon)*. |
-| **`shadow-diff`** | `In the Lab` | Early exploration in behavioral diffing and verification workflows for fast-moving codebases. |
+| **[tags](https://github.com/JFinchy/tags)** ([No Twins &#8599;](https://chromewebstore.google.com/detail/no-twins-stop-duplicate-t/eoaeamkgdgnmfgfdkkmffhmpncfjidfo)) | `Browser UX` | Two Chrome extensions for people with too many tabs: Tagged finds and saves them, No Twins stops duplicates. |
+| **[screen-reflection](https://github.com/JFinchy/screen-reflection)** | `macOS Utility` | Menu bar app in Rust that shares just a framed zone of your screen in Slack Huddle, Zoom or Meet. |
+| **[shadow-diff](https://github.com/JFinchy/shadow-diff)** | `API Migrations` | Single-binary Go sidecar that compares a new API with the legacy one on sampled reads, with a CI cutover gate. |
 
 ---
 
@@ -52,7 +53,7 @@
 </p>
 
 - **Product outcomes over hype** — Start from the real user or team bottleneck, ship crisp frontend and full-stack software, and measure whether it actually saves time.
-- **Developer enablement as leverage** — Build local-first tools (`mouthpiece`, `rewind`, `tag`) that remove daily friction for engineers and coding agents alike.
+- **Developer enablement as leverage** — Build local-first tools (`mouthpiece`, `plumb`, `tags`) that remove daily friction for engineers and coding agents alike.
 - **Applied AI with hard guardrails** — Pair modern LLM workflows with deterministic checks (`gate`), clean UX, and runtime proof so teams can ship AI features with confidence.
 
 ---
@@ -73,12 +74,12 @@
 <!-- SHIP-LOG:START -->
 | Date | Repository | Activity |
 | :--- | :--- | :--- |
+| `2026-12-30` | [**plumb**](https://github.com/JFinchy/plumb) | Pushed — Execution Intelligence Workbench (AST ↔ OTel) |
+| `2026-12-30` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Merged PR — #8 (`compare-paste-settings`) |
+| `2026-12-30` | [**playground**](https://github.com/JFinchy/playground) | Opened PR — #39 (`JFinchy/swarm`) |
+| `2026-12-30` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Opened PR — #8 (`compare-paste-settings`) |
 | `2026-12-30` | [**gate**](https://github.com/JFinchy/gate) | Pushed — to `main` |
 | `2026-12-29` | [**playground**](https://github.com/JFinchy/playground) | Branched — `JFinchy/cart-strategies` |
-| `2026-12-30` | [**playground**](https://github.com/JFinchy/playground) | Pushed — to `fix/audit-hardening` |
-| `2026-12-30` | [**playground**](https://github.com/JFinchy/playground) | Pushed — to `main` |
-| `2026-12-30` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Pushed — to `main` |
-| `2026-12-30` | [**playground**](https://github.com/JFinchy/playground) | Merged PR — #38 (`fix/audit-backend`) |
 <!-- SHIP-LOG:END -->
 
 </details>

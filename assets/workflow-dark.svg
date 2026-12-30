@@ -57,7 +57,7 @@
     <text x="494" y="118" text-anchor="middle" fill="#f2f0e8" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Ship Dev Tools</text>
     <text x="494" y="138" text-anchor="middle" fill="#a6aebf" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">local-first ergonomics</text>
     <line x1="420" y1="156" x2="568" y2="156" stroke="#262f40" />
-    <text x="494" y="174" text-anchor="middle" fill="#8892a6" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.6">mouthpiece · tag</text>
+    <text x="494" y="174" text-anchor="middle" fill="#8892a6" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.6">mouthpiece · tags</text>
   </g>
   <g>
     <rect x="600" y="64" width="172" height="128" rx="6" fill="#0f131b" />
@@ -67,7 +67,7 @@
     <text x="686" y="118" text-anchor="middle" fill="#ff6b4a" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Wire Guardrails</text>
     <text x="686" y="138" text-anchor="middle" fill="#a6aebf" font-family="'Geist', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">evals, PII &amp; traces</text>
     <line x1="612" y1="156" x2="760" y2="156" stroke="#262f40" />
-    <text x="686" y="174" text-anchor="middle" fill="#8892a6" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.6">gate · rewind · shadow-diff</text>
+    <text x="686" y="174" text-anchor="middle" fill="#8892a6" font-family="'Geist Mono', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.6">gate · plumb · shadow-diff</text>
   </g>
 
   <line x1="24" y1="252" x2="776" y2="252" stroke="#262f40" />

@@ -72,13 +72,15 @@ const THEMES = {
 
 const REPO_BLURBS = {
   gate: 'Deterministic evals, PII guard & DAG testing',
-  rewind: 'Execution Intelligence Workbench (AST ↔ OTel)',
+  plumb: 'Execution Intelligence Workbench (AST ↔ OTel)',
   mouthpiece: 'On-device dictation for Apple Silicon & agents',
   shotlab: 'Launch monitor analytics, 3D Game Lab & OBS',
   'stack-explorer': 'Interactive AWS & browser rendering visualizer',
   playground: '6-framework storefront benchmark + Web Vitals',
   'morning-pod': 'Next.js 15 + Bun AI podcast generator',
-  tag: 'Smart browser tab management extension',
+  tags: 'Tagged & No Twins: Chrome tab extensions',
+  'screen-reflection': 'Share just one zone of your macOS screen',
+  'shadow-diff': 'Go sidecar for safe API migrations',
 };
 
 const FALLBACK_DATA = {
@@ -86,13 +88,13 @@ const FALLBACK_DATA = {
   latestPushAt: '2026-12-20T16:36:20Z',
   repoPushes: {
     gate: '2026-12-20T16:36:20Z',
-    rewind: '2026-12-20T16:00:00Z',
+    plumb: '2026-12-30T16:00:00Z',
     mouthpiece: '2026-12-17T20:54:03Z',
     playground: '2026-12-11T18:00:00Z',
   },
   shipLog: [
     { date: '2026-12-20', repo: 'gate', url: 'https://github.com/JFinchy/gate', action: 'Pushed', detail: 'Deterministic evals, PII guard & DAG testing' },
-    { date: '2026-12-20', repo: 'rewind', url: 'https://github.com/JFinchy/rewind', action: 'Pushed', detail: 'Execution Intelligence Workbench (AST ↔ OTel)' },
+    { date: '2026-12-20', repo: 'plumb', url: 'https://github.com/JFinchy/plumb', action: 'Pushed', detail: 'Execution Intelligence Workbench (AST ↔ OTel)' },
     { date: '2026-12-17', repo: 'mouthpiece', url: 'https://github.com/JFinchy/mouthpiece', action: 'Branched', detail: '`fix-long-dictation`' },
     { date: '2026-12-17', repo: 'shotlab', url: 'https://github.com/JFinchy/shotlab', action: 'Pushed', detail: 'to `main`' },
     { date: '2026-12-17', repo: 'mouthpiece', url: 'https://github.com/JFinchy/mouthpiece', action: 'Pushed', detail: 'to `main`' },
@@ -432,24 +434,24 @@ const FLAGSHIP_CARDS = [
       <rect x="26" y="31" width="22" height="22" rx="2" transform="rotate(45 37 42)" fill="none" stroke="${t.vermilion}" stroke-width="2" />`,
   },
   {
-    id: 'rewind',
-    title: 'rewind',
+    id: 'plumb',
+    title: 'plumb',
     badge: 'DEV ENABLEMENT · TRACING',
-    line1: 'Bridges static ASTs and OpenTelemetry spans for',
-    line2: 'fast incident triage and verifiable PR reviews.',
-    tags: ['TypeScript', 'Compiler AST', 'OpenTelemetry'],
+    line1: "Joins your code's AST to OpenTelemetry spans to",
+    line2: "show which branch ran, or says it can't tell.",
+    tags: ['TypeScript', 'OpenTelemetry', 'MCP'],
     defaultStamp: 'ACTIVE',
     stampAccent: 'cobalt',
     glyph: (t) => `
-      <circle cx="34" cy="44" r="15" fill="none" stroke="${t.cobalt}" stroke-width="2" stroke-dasharray="72 22" />
-      <path d="M23 32 L19 40 L28 40" fill="none" stroke="${t.cobalt}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
-      <path d="M34 36 V44 L40 48" fill="none" stroke="${t.vermilion}" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />`,
+      <path d="M20 26 H48" fill="none" stroke="${t.cobalt}" stroke-width="2" stroke-linecap="round" />
+      <path d="M34 26 V44" fill="none" stroke="${t.cobalt}" stroke-width="2" />
+      <polygon points="34,43 43,50 34,63 25,50" fill="${t.vermilionSoft}" stroke="${t.vermilion}" stroke-width="2" stroke-linejoin="round" />`,
   },
 ];
 
 function computeCardStamp(card, data) {
   const pushed = data.repoPushes?.[card.id];
-  if (pushed && (card.id === 'gate' || card.id === 'rewind')) {
+  if (pushed && (card.id === 'gate' || card.id === 'plumb')) {
     const rel = relativeTime(pushed, data.now);
     if (rel === 'today') return 'PUSHED TODAY';
     if (rel.endsWith('d ago')) return `PUSHED ${rel.toUpperCase()}`;
@@ -530,14 +532,14 @@ function renderWorkflow(mode) {
       tag: 'ENABLEMENT',
       name: 'Ship Dev Tools',
       sub: 'local-first ergonomics',
-      repos: 'mouthpiece · tag',
+      repos: 'mouthpiece · tags',
       focal: false,
     },
     {
       tag: 'APPLIED AI',
       name: 'Wire Guardrails',
       sub: 'evals, PII & traces',
-      repos: 'gate · rewind · shadow-diff',
+      repos: 'gate · plumb · shadow-diff',
       focal: true,
     },
   ];

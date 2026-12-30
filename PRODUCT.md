@@ -9,7 +9,7 @@ web
 ## Users
 
 - **Primary:** Hiring managers, Staff+ engineers, and technical founders evaluating Jake Finch (`@JFinchy`) for Senior/Staff full-stack and AI-systems roles during a fast (<30s) GitHub profile scan.
-- **Secondary:** Fellow engineers and builders exploring open-source tools like `mouthpiece`, `gate`, `rewind`, and `shotlab`.
+- **Secondary:** Fellow engineers and builders exploring open-source tools like `mouthpiece`, `gate`, `plumb`, and `shotlab`.
 
 ## Product Purpose
 
@@ -17,7 +17,7 @@ Serve as Jake Finch's GitHub profile landing page (`github.com/JFinchy`) so a te
 
 ## Positioning
 
-Frontend-leaning full-stack developer who loves developer tooling, enablement, and applied AI workflows—focused on product-driven solutions that clear real bottlenecks and move businesses forward today. Pairs Staff-level technical breadth (`playground` 6-framework benchmark, `mouthpiece` Rust/Metal dictation + MCP, `stack-explorer` interactive systems visualizer, `gate` deterministic AI guardrails, `rewind` AST-to-OTel workbench, `shotlab` 3D golf lab, `morning-pod`, `tag`, `shadow-diff`) with playful builder energy and zero corporate cheese.
+Frontend-leaning full-stack developer who loves developer tooling, enablement, and applied AI workflows—focused on product-driven solutions that clear real bottlenecks and move businesses forward today. Pairs Staff-level technical breadth (`playground` 6-framework benchmark, `mouthpiece` Rust/Metal dictation + MCP, `stack-explorer` interactive systems visualizer, `gate` deterministic AI guardrails, `plumb` AST-to-OTel workbench, `shotlab` 3D golf lab, `morning-pod`, `tags`, `screen-reflection`, `shadow-diff`) with playful builder energy and zero corporate cheese.
 
 ## Operating Context
 
@@ -39,14 +39,15 @@ Frontend-leaning full-stack developer who loves developer tooling, enablement, a
 ## Evidence on Hand
 
 - `gate` (`github.com/JFinchy/gate`) — Deterministic-first verification, PII pseudonymization, DAG trajectory testing, and model economics for production AI (TypeScript, Rust NAPI-RS, Vitest, MCP).
-- `rewind` (`github.com/JFinchy/rewind`) — Codebase-agnostic Execution Intelligence Workbench bridging static compiler ASTs and runtime OpenTelemetry spans with epistemic proof (`Evidenced` / `Inferred` / `Can't tell`) and default-deny PII.
+- `plumb` (`github.com/JFinchy/plumb`) — Codebase-agnostic Execution Intelligence Workbench bridging static compiler ASTs and runtime OpenTelemetry spans with epistemic proof (`Evidenced` / `Inferred` / `Can't tell`) and default-deny PII.
 - `mouthpiece` (`github.com/JFinchy/mouthpiece`, live site `https://jfinchy.github.io/mouthpiece/`) — Private on-device Apple Silicon dictation built in Rust, Tauri v2, and `whisper.cpp` on Metal, with built-in MCP server for Claude Code, Codex, Gemini CLI, and Cursor.
 - `shotlab` (`github.com/JFinchy/shotlab`) — Offline desktop golf launch monitor analytics, causal strokes-gained coaching, swing replay, 11 OBS overlays, and a Three.js 3D Game Lab.
 - `stack-explorer` (`github.com/JFinchy/stack-explorer`, live at `https://jfinchy.github.io/stack-explorer/`) — Zero-dependency offline interactive visualizer tracing requests through AWS, browsers, and CI/CD.
 - `playground` (`github.com/JFinchy/playground`) — One storefront across 6 frameworks (React, SolidJS, Svelte, Next.js, Rust/WASM Leptos, Phoenix LiveView) on REST/tRPC/GraphQL with live Web Vitals.
 - `morning-pod` (`github.com/JFinchy/morning-pod`) — AI podcast generator built with Next.js 15, TypeScript, Bun, Tailwind 4, Playwright E2E (48 combinations), and WCAG-AA UI (TTS refresh planned).
-- `tag` (`github.com/JFinchy/tag`) — Smart browser tab-management extension (grouping, suspension, memory tracking, keyboard shortcuts; preparing to open-source).
-- `shadow-diff` — Early exploration in behavioral diffing and verification workflows.
+- `tags` (`github.com/JFinchy/tags`) — Tagged and No Twins, two Chrome extensions for tab overload (No Twins is in the Chrome Web Store).
+- `screen-reflection` (`github.com/JFinchy/screen-reflection`) — macOS menu bar app that shares a framed zone of the screen.
+- `shadow-diff` (`github.com/JFinchy/shadow-diff`) — Single-binary Go sidecar that compares old and new APIs during a migration.
 - Personal portfolio site: `https://www.jakefinch.dev/`
 - Live Morning Pod app: `https://morning-podcast.vercel.app`
 - Live GitHub telemetry: ~1,640 contributions/year, 25/30 active days, 22 original public repos.
