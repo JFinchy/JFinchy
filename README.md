@@ -73,12 +73,12 @@
 <!-- SHIP-LOG:START -->
 | Date | Repository | Activity |
 | :--- | :--- | :--- |
-| `2026-12-30` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Merged PR — #7 (`fix/zbus-advisories`) |
-| `2026-12-30` | [**gate**](https://github.com/JFinchy/gate) | Branched — `fix/v0.2-audit-hardening` |
-| `2026-12-30` | [**playground**](https://github.com/JFinchy/playground) | Merged PR — #37 (`fix/audit-storefronts`) |
+| `2026-12-30` | [**gate**](https://github.com/JFinchy/gate) | Pushed — to `main` |
+| `2026-12-29` | [**playground**](https://github.com/JFinchy/playground) | Branched — `JFinchy/cart-strategies` |
+| `2026-12-30` | [**playground**](https://github.com/JFinchy/playground) | Pushed — to `fix/audit-hardening` |
 | `2026-12-30` | [**playground**](https://github.com/JFinchy/playground) | Pushed — to `main` |
-| `2026-12-30` | [**playground**](https://github.com/JFinchy/playground) | Opened PR — #37 (`fix/audit-storefronts`) |
-| `2026-12-30` | [**playground**](https://github.com/JFinchy/playground) | Merged PR — #36 (`fix/audit-hardening`) |
+| `2026-12-30` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Pushed — to `main` |
+| `2026-12-30` | [**playground**](https://github.com/JFinchy/playground) | Merged PR — #38 (`fix/audit-backend`) |
 <!-- SHIP-LOG:END -->
 
 </details>
