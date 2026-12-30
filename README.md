@@ -92,12 +92,12 @@ I built an AI podcast generator with Next.js 15, Bun, Playwright E2E and a WCAG-
 <!-- SHIP-LOG:START -->
 | Date | Repository | Activity |
 | :--- | :--- | :--- |
-| `2026-12-30` | [**plumb**](https://github.com/JFinchy/plumb) | Pushed — Execution Intelligence Workbench (AST ↔ OTel) |
-| `2026-12-30` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Merged PR — #8 (`compare-paste-settings`) |
-| `2026-12-30` | [**playground**](https://github.com/JFinchy/playground) | Opened PR — #39 (`JFinchy/swarm`) |
-| `2026-12-30` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Opened PR — #8 (`compare-paste-settings`) |
-| `2026-12-30` | [**gate**](https://github.com/JFinchy/gate) | Pushed — to `main` |
-| `2026-12-29` | [**playground**](https://github.com/JFinchy/playground) | Branched — `JFinchy/cart-strategies` |
+| `2026-12-30` | [**shotlab**](https://github.com/JFinchy/shotlab) | Pushed — Launch monitor analytics, 3D Game Lab & OBS |
+| `2026-12-30` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Opened PR — #10 (`secrets-speed-test`) |
+| `2026-12-30` | [**playground**](https://github.com/JFinchy/playground) | Branched — `fix/audit-backend` |
+| `2026-12-30` | [**plumb**](https://github.com/JFinchy/plumb) | Merged PR — #3 (`fix-flaky-pii`) |
+| `2026-12-30` | [**plumb**](https://github.com/JFinchy/plumb) | Opened PR — #3 (`fix-flaky-pii`) |
+| `2026-12-30` | [**plumb**](https://github.com/JFinchy/plumb) | Merged PR — #2 (`fix-early-exit`) |
 <!-- SHIP-LOG:END -->
 
 </details>
