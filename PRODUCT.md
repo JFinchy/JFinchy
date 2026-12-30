@@ -28,7 +28,7 @@ Frontend-leaning full-stack developer who loves developer tooling, enablement, a
 ## Capabilities and Constraints
 
 - **Zero-maintenance automation:** GitHub Action (`scripts/update-profile.mjs` + `.github/workflows/update-profile.yml`) refreshes live telemetry and ship log automatically via GitHub API, avoiding flaky third-party stat servers and avoiding empty-commit spam.
-- **Immediately clickable live demos:** Direct, unmistakable links to personal portfolio (`https://www.jakefinch.dev/`), `https://jfinchy.github.io/mouthpiece/`, `https://jfinchy.github.io/stack-explorer/`, and `https://morning-podcast.vercel.app`, plus LinkedIn (`https://www.linkedin.com/in/JacobFinch`) and email (`JacobDavidFinch@gmail.com`).
+- **Immediately clickable live demos:** Direct, unmistakable links to personal portfolio (`https://www.jakefinch.dev/`), `https://jfinchy.github.io/mouthpiece/` and `https://jfinchy.github.io/stack-explorer/`, plus LinkedIn (`https://www.linkedin.com/in/JacobFinch`) and email (`JacobDavidFinch@gmail.com`).
 - **GitHub Markdown/SVG constraints:** No client-side JS execution in README; pure SVG primitives + GitHub-safe HTML/Markdown only.
 
 ## Brand Commitments
@@ -44,12 +44,11 @@ Frontend-leaning full-stack developer who loves developer tooling, enablement, a
 - `shotlab` (`github.com/JFinchy/shotlab`) — Offline desktop golf launch monitor analytics, causal strokes-gained coaching, swing replay, 11 OBS overlays, and a Three.js 3D Game Lab.
 - `stack-explorer` (`github.com/JFinchy/stack-explorer`, live at `https://jfinchy.github.io/stack-explorer/`) — Zero-dependency offline interactive visualizer tracing requests through AWS, browsers, and CI/CD.
 - `playground` (`github.com/JFinchy/playground`) — One storefront across 6 frameworks (React, SolidJS, Svelte, Next.js, Rust/WASM Leptos, Phoenix LiveView) on REST/tRPC/GraphQL with live Web Vitals.
-- `morning-pod` (`github.com/JFinchy/morning-pod`) — AI podcast generator built with Next.js 15, TypeScript, Bun, Tailwind 4, Playwright E2E (48 combinations), and WCAG-AA UI (TTS refresh planned).
+- `morning-pod` (`github.com/JFinchy/morning-pod`) — Deprecated December 2026, kept as a case study: an AI podcast generator replaced by scheduled Gemini agents and Gemini Notebook audio. Do not link its live deployment.
 - `tags` (`github.com/JFinchy/tags`) — Tagged and No Twins, two Chrome extensions for tab overload (No Twins is in the Chrome Web Store).
 - `screen-reflection` (`github.com/JFinchy/screen-reflection`) — macOS menu bar app that shares a framed zone of the screen.
 - `shadow-diff` (`github.com/JFinchy/shadow-diff`) — Single-binary Go sidecar that compares old and new APIs during a migration.
 - Personal portfolio site: `https://www.jakefinch.dev/`
-- Live Morning Pod app: `https://morning-podcast.vercel.app`
 - Live GitHub telemetry: ~1,640 contributions/year, 25/30 active days, 22 original public repos.
 - Existing exploratory voice drafts in `design-examples/` (01–12).
 

@@ -77,7 +77,7 @@ const REPO_BLURBS = {
   shotlab: 'Launch monitor analytics, 3D Game Lab & OBS',
   'stack-explorer': 'Interactive AWS & browser rendering visualizer',
   playground: '6-framework storefront benchmark + Web Vitals',
-  'morning-pod': 'Next.js 15 + Bun AI podcast generator',
+  'morning-pod': 'AI podcast generator (deprecated)',
   tags: 'Tagged & No Twins: Chrome tab extensions',
   'screen-reflection': 'Share just one zone of your macOS screen',
   'shadow-diff': 'Go sidecar for safe API migrations',
@@ -443,9 +443,11 @@ const FLAGSHIP_CARDS = [
     defaultStamp: 'ACTIVE',
     stampAccent: 'cobalt',
     glyph: (t) => `
-      <path d="M20 26 H48" fill="none" stroke="${t.cobalt}" stroke-width="2" stroke-linecap="round" />
-      <path d="M34 26 V44" fill="none" stroke="${t.cobalt}" stroke-width="2" />
-      <polygon points="34,43 43,50 34,63 25,50" fill="${t.vermilionSoft}" stroke="${t.vermilion}" stroke-width="2" stroke-linejoin="round" />`,
+      <path d="M34 61 V50 C34 42 22 43 22 33" fill="none" stroke="${t.cobalt}" stroke-width="2.4" stroke-linecap="round" />
+      <path d="M34 50 C34 42 46 43 46 33" fill="none" stroke="${t.vermilion}" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 3.5" />
+      <circle cx="34" cy="61" r="3.6" fill="${t.cobalt}" />
+      <circle cx="22" cy="29" r="4.6" fill="${t.cobalt}" />
+      <circle cx="46" cy="29" r="4" fill="none" stroke="${t.vermilion}" stroke-width="2" />`,
   },
 ];
 
@@ -518,7 +520,7 @@ function renderWorkflow(mode) {
       tag: 'PRODUCT',
       name: 'Find Bottleneck',
       sub: 'real user & team drag',
-      repos: 'shotlab · morning-pod',
+      repos: 'shotlab · screen-reflection',
       focal: false,
     },
     {
@@ -670,7 +672,6 @@ async function main() {
     { id: 'portfolio', label: 'jakefinch.dev ↗', role: 'vermilion' },
     { id: 'mouthpiece', label: 'Mouthpiece ↗', role: 'cobalt' },
     { id: 'stack-explorer', label: 'Stack Explorer ↗', role: 'cobalt' },
-    { id: 'morning-pod', label: 'Morning Pod ↗', role: 'cobalt' },
     { id: 'linkedin', label: 'LinkedIn ↗', role: 'ink' },
     { id: 'email', label: 'Email', role: 'ink' },
   ];

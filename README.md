@@ -10,7 +10,6 @@
   <a href="https://www.jakefinch.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-portfolio-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/chip-portfolio-light.svg" /><img alt="jakefinch.dev" src="./assets/chip-portfolio-light.svg" /></picture></a>&nbsp;
   <a href="https://jfinchy.github.io/mouthpiece/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-mouthpiece-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/chip-mouthpiece-light.svg" /><img alt="Mouthpiece Live" src="./assets/chip-mouthpiece-light.svg" /></picture></a>&nbsp;
   <a href="https://jfinchy.github.io/stack-explorer/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-stack-explorer-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/chip-stack-explorer-light.svg" /><img alt="Stack Explorer Live" src="./assets/chip-stack-explorer-light.svg" /></picture></a>&nbsp;
-  <a href="https://morning-podcast.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-morning-pod-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/chip-morning-pod-light.svg" /><img alt="Morning Pod Live" src="./assets/chip-morning-pod-light.svg" /></picture></a>&nbsp;
   <a href="https://www.linkedin.com/in/JacobFinch"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/chip-linkedin-light.svg" /><img alt="LinkedIn" src="./assets/chip-linkedin-light.svg" /></picture></a>&nbsp;
   <a href="mailto:JacobDavidFinch@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/chip-email-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/chip-email-light.svg" /><img alt="Email" src="./assets/chip-email-light.svg" /></picture></a>
 </p>
@@ -35,10 +34,25 @@
 | :--- | :--- | :--- |
 | **[stack-explorer](https://github.com/JFinchy/stack-explorer)** ([live &#8599;](https://jfinchy.github.io/stack-explorer/)) | `Frontend & Systems` | Offline interactive visualizer tracing a request through AWS, browser rendering, and CI/CD. |
 | **[shotlab](https://github.com/JFinchy/shotlab)** | `Product & 3D` | Desktop launch-monitor analytics, causal coaching, 11 OBS overlays, and a Three.js 3D Game Lab. |
-| **[morning-pod](https://github.com/JFinchy/morning-pod)** ([live &#8599;](https://morning-podcast.vercel.app)) | `Applied AI Product` | Next.js 15 + Bun AI podcast generator with 48-combo Playwright E2E and WCAG-AA UI *(TTS upgrade next)*. |
 | **[tags](https://github.com/JFinchy/tags)** ([No Twins &#8599;](https://chromewebstore.google.com/detail/no-twins-stop-duplicate-t/eoaeamkgdgnmfgfdkkmffhmpncfjidfo)) | `Browser UX` | Two Chrome extensions for people with too many tabs: Tagged finds and saves them, No Twins stops duplicates. |
 | **[screen-reflection](https://github.com/JFinchy/screen-reflection)** | `macOS Utility` | Menu bar app in Rust that shares just a framed zone of your screen in Slack Huddle, Zoom or Meet. |
 | **[shadow-diff](https://github.com/JFinchy/shadow-diff)** | `API Migrations` | Single-binary Go sidecar that compares a new API with the legacy one on sampled reads, with a CI cutover gate. |
+
+#### Experiments & Learning
+
+| Project | What It Is |
+| :--- | :--- |
+| **[garage-gym-trainer](https://github.com/JFinchy/agentic-garage-gym-personal-trainer)** | LangGraph personal trainer that retrieves from training PDFs and coaches you through a workout. |
+| **[agentic-caddy](https://github.com/JFinchy/agentic-caddy)** | Voice golf caddy prototype on the Gemini Live API. |
+| **[just](https://github.com/JFinchy/just)** | A Jest-like test runner built from scratch to learn how they work: mocks, matchers and workers. |
+| **[gemini-code](https://github.com/JFinchy/gemini-code)** | My Gemini CLI setup of commands, skills and sandbox policies for agent-run development. |
+| **[zeroclaw-playground](https://github.com/JFinchy/zeroclaw-playground)** | Personal agent skills and config, where I make sense of long-running agents. |
+
+#### Case Study: I Built It, Then Better AI Replaced It
+
+**[morning-pod](https://github.com/JFinchy/morning-pod)** &middot; `Deprecated, December 2026`
+
+I built an AI podcast generator with Next.js 15, Bun, Playwright E2E and a WCAG-AA UI. Then better tools arrived. Now Gemini agents run on a schedule each morning, pick my articles, and Gemini Notebook turns them into audio. Paying for a good enough text-to-speech model no longer made sense. The repo stays up as history, with the replacement workflow written up at the top.
 
 ---
 
