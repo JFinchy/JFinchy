@@ -73,12 +73,12 @@
 <!-- SHIP-LOG:START -->
 | Date | Repository | Activity |
 | :--- | :--- | :--- |
-| `2026-12-29` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Opened PR — #6 (`prompter`) |
-| `2026-12-29` | [**morning-pod**](https://github.com/JFinchy/morning-pod) | Merged PR — #275 (`JFinchy/docs-mark-repo-deprecated`) |
-| `2026-12-29` | [**morning-pod**](https://github.com/JFinchy/morning-pod) | Opened PR — #275 (`JFinchy/docs-mark-repo-deprecated`) |
-| `2026-12-29` | [**shadow-diff**](https://github.com/JFinchy/shadow-diff) | Pushed — to `main` |
-| `2026-12-29` | [**stack-explorer**](https://github.com/JFinchy/stack-explorer) | Branched — `start-here-and-ai-tabs` |
-| `2026-12-29` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Pushed — to `clipboard-compression` |
+| `2026-12-30` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Merged PR — #7 (`fix/zbus-advisories`) |
+| `2026-12-30` | [**gate**](https://github.com/JFinchy/gate) | Branched — `fix/v0.2-audit-hardening` |
+| `2026-12-30` | [**playground**](https://github.com/JFinchy/playground) | Merged PR — #37 (`fix/audit-storefronts`) |
+| `2026-12-30` | [**playground**](https://github.com/JFinchy/playground) | Pushed — to `main` |
+| `2026-12-30` | [**playground**](https://github.com/JFinchy/playground) | Opened PR — #37 (`fix/audit-storefronts`) |
+| `2026-12-30` | [**playground**](https://github.com/JFinchy/playground) | Merged PR — #36 (`fix/audit-hardening`) |
 <!-- SHIP-LOG:END -->
 
 </details>
