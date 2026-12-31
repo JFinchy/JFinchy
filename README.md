@@ -92,12 +92,12 @@ I built an AI podcast generator with Next.js 15, Bun, Playwright E2E and a WCAG-
 <!-- SHIP-LOG:START -->
 | Date | Repository | Activity |
 | :--- | :--- | :--- |
-| `2026-12-29` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Branched — `prompter` |
-| `2026-12-30` | [**plumb**](https://github.com/JFinchy/plumb) | Branched — `ci` |
-| `2026-12-31` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Merged PR — #10 (`secrets-speed-test`) |
-| `2026-12-30` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Branched — `compare-paste-settings` |
-| `2026-12-30` | [**playground**](https://github.com/JFinchy/playground) | Branched — `JFinchy/style-lab` |
-| `2026-12-30` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Opened PR — #10 (`secrets-speed-test`) |
+| `2026-12-31` | [**stack-explorer**](https://github.com/JFinchy/stack-explorer) | Pushed — Interactive AWS & browser rendering visualizer |
+| `2026-12-31` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Pushed — On-device dictation for Apple Silicon & agents |
+| `2026-12-30` | [**playground**](https://github.com/JFinchy/playground) | Pushed — to `fix/audit-storefronts` |
+| `2026-12-30` | [**playground**](https://github.com/JFinchy/playground) | Branched — `fix/audit-hardening` |
+| `2026-12-30` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Branched — `secrets-speed-test` |
+| `2026-12-30` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Pushed — to `main` |
 <!-- SHIP-LOG:END -->
 
 </details>
