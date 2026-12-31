@@ -93,11 +93,11 @@ I built an AI podcast generator with Next.js 15, Bun, Playwright E2E and a WCAG-
 | Date | Repository | Activity |
 | :--- | :--- | :--- |
 | `2026-12-31` | [**stack-explorer**](https://github.com/JFinchy/stack-explorer) | Pushed — Interactive AWS & browser rendering visualizer |
-| `2026-12-31` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Pushed — On-device dictation for Apple Silicon & agents |
-| `2026-12-30` | [**playground**](https://github.com/JFinchy/playground) | Pushed — to `fix/audit-storefronts` |
-| `2026-12-30` | [**playground**](https://github.com/JFinchy/playground) | Branched — `fix/audit-hardening` |
-| `2026-12-30` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Branched — `secrets-speed-test` |
-| `2026-12-30` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Pushed — to `main` |
+| `2026-12-30` | [**shotlab**](https://github.com/JFinchy/shotlab) | Pushed — to `release-builds` |
+| `2026-12-31` | [**playground**](https://github.com/JFinchy/playground) | Merged PR — #39 (`JFinchy/swarm`) |
+| `2026-12-30` | [**plumb**](https://github.com/JFinchy/plumb) | Pushed — to `main` |
+| `2026-12-31` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Pushed — to `main` |
+| `2026-12-30` | [**plumb**](https://github.com/JFinchy/plumb) | Branched — `fix-early-exit` |
 <!-- SHIP-LOG:END -->
 
 </details>
