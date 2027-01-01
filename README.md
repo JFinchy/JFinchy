@@ -92,12 +92,12 @@ I built an AI podcast generator with Next.js 15, Bun, Playwright E2E and a WCAG-
 <!-- SHIP-LOG:START -->
 | Date | Repository | Activity |
 | :--- | :--- | :--- |
+| `2026-12-31` | [**stack-explorer**](https://github.com/JFinchy/stack-explorer) | Branched — `JFinchy/deep-links` |
+| `2026-12-31` | [**stack-explorer**](https://github.com/JFinchy/stack-explorer) | Pushed — to `main` |
+| `2026-12-30` | [**plumb**](https://github.com/JFinchy/plumb) | Branched — `main` |
+| `2026-12-30` | [**playground**](https://github.com/JFinchy/playground) | Pushed — to `JFinchy/swarm` |
+| `2026-12-30` | [**tags**](https://github.com/JFinchy/tags) | Pushed — to `main` |
 | `2026-12-30` | [**plumb**](https://github.com/JFinchy/plumb) | Pushed — to `main` |
-| `2026-12-30` | [**shotlab**](https://github.com/JFinchy/shotlab) | Pushed — to `release-builds` |
-| `2026-12-31` | [**playground**](https://github.com/JFinchy/playground) | Merged PR — #39 (`JFinchy/swarm`) |
-| `2026-12-31` | [**mouthpiece**](https://github.com/JFinchy/mouthpiece) | Pushed — to `main` |
-| `2026-12-30` | [**plumb**](https://github.com/JFinchy/plumb) | Branched — `fix-early-exit` |
-| `2026-12-30` | [**shotlab**](https://github.com/JFinchy/shotlab) | Pushed — to `main` |
 <!-- SHIP-LOG:END -->
 
 </details>
