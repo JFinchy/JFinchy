@@ -92,12 +92,12 @@ I built an AI podcast generator with Next.js 15, Bun, Playwright E2E and a WCAG-
 <!-- SHIP-LOG:START -->
 | Date | Repository | Activity |
 | :--- | :--- | :--- |
+| `2026-12-31` | [**playground**](https://github.com/JFinchy/playground) | Pushed — to `main` |
+| `2027-01-02` | [**stack-explorer**](https://github.com/JFinchy/stack-explorer) | Merged PR — #3 (`JFinchy/computer-parts-network-diagrams`) |
+| `2027-01-02` | [**stack-explorer**](https://github.com/JFinchy/stack-explorer) | Opened PR — #3 (`JFinchy/computer-parts-network-diagrams`) |
 | `2027-01-01` | [**shotlab**](https://github.com/JFinchy/shotlab) | Merged PR — #12 (`feat/garage-batch`) |
 | `2027-01-01` | [**shotlab**](https://github.com/JFinchy/shotlab) | Opened PR — #12 (`feat/garage-batch`) |
 | `2026-12-31` | [**playground**](https://github.com/JFinchy/playground) | Pushed — to `JFinchy/swarm` |
-| `2026-12-31` | [**stack-explorer**](https://github.com/JFinchy/stack-explorer) | Branched — `JFinchy/deep-links` |
-| `2026-12-31` | [**stack-explorer**](https://github.com/JFinchy/stack-explorer) | Pushed — to `main` |
-| `2026-12-30` | [**plumb**](https://github.com/JFinchy/plumb) | Branched — `main` |
 <!-- SHIP-LOG:END -->
 
 </details>
